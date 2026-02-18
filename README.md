@@ -90,6 +90,7 @@ python integrated_agent.py
 This powerful mode generates **customized MCP server recommendations** based on your specific use case.
 
 **How it works:**
+
 1. Select option `2`
 2. Describe your task/use case:
    - `Build customer support multi-agent system`
@@ -100,6 +101,7 @@ This powerful mode generates **customized MCP server recommendations** based on 
 4. Generates detailed markdown report: `mcp_task_suggestions.md`
 
 **Generated Report Includes:**
+
 - ✅ Recommended MCP servers (tailored to your use case)
 - ✅ Technical rationale (why each tool fits)
 - ✅ Ready-to-use config snippets
@@ -107,18 +109,22 @@ This powerful mode generates **customized MCP server recommendations** based on 
 - ✅ Expected benefits
 
 **Example Generated Output:**
+
 ```markdown
 # MCP Recommendations for: Customer Support System
 
 ## Recommended Tools
+
 1. **SQLite MCP** - Store tickets, history, user profiles
 2. **Sequential Thinking** - Multi-step reasoning for complex issues
 3. **Brave Search** - Fetch KB articles and documentation
 
 ## Implementation
+
 {...JSON config ready to copy...}
 
 ## Expected Benefits
+
 - 40% faster resolution times
 - Persistent context across sessions
 ```
@@ -129,12 +135,12 @@ This powerful mode generates **customized MCP server recommendations** based on 
 
 Both modes create useful output files:
 
-| Mode | Output File | Contains |
-|------|-------------|----------|
-| Mode 1: Optimization | `optimization_report.md` | Analysis of current config + applied changes |
-| Mode 2: Suggestions | `mcp_task_suggestions.md` | Tailored MCP recommendations for your use case |
-| Both | `mcp_research_findings.json` | Raw research data from web search |
-| Both | `claude_desktop_config.json.bak_*` | Automatic backup before changes |
+| Mode                 | Output File                        | Contains                                       |
+| -------------------- | ---------------------------------- | ---------------------------------------------- |
+| Mode 1: Optimization | `optimization_report.md`           | Analysis of current config + applied changes   |
+| Mode 2: Suggestions  | `mcp_task_suggestions.md`          | Tailored MCP recommendations for your use case |
+| Both                 | `mcp_research_findings.json`       | Raw research data from web search              |
+| Both                 | `claude_desktop_config.json.bak_*` | Automatic backup before changes                |
 
 ## Integration with NEO (VSCode Extension)
 
@@ -288,14 +294,3 @@ def __init__(self, model_name="anthropic/claude-3.5-sonnet"):  # Higher quality
 ## License
 
 MIT License - See [LICENSE](LICENSE)
-
-## Quick Links
-
-- [MCP Official Docs](https://modelcontextprotocol.io/)
-- [MCP Servers](https://github.com/modelcontextprotocol/servers)
-- [OpenRouter](https://openrouter.ai/)
-- [NEO Extension](https://marketplace.visualstudio.com/items?itemName=NeoResearchInc.heyneo)
-
----
-
-**Version:** 1.0.0 | **Maintainer:** Neo Research Inc.
